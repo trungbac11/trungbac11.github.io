@@ -4,7 +4,7 @@ window.PORTFOLIO_CONFIG = {
   // Add another object to this list to add a school. First entry appears first.
   education: [
     {
-      name: '越南國家大學胡志明市自然科學大學',
+      name: '越南國家大學胡志明市自然科學大學（HCMUS）',
       degree: '數學與資訊科學學士',
       detail: '資料科學專業',
       period: '2022 — 2026',
