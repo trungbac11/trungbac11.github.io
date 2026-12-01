@@ -12,8 +12,8 @@ window.PORTFOLIO_CONFIG = {
       highlights: ['GPA 3.42 / 4.0', '提前一學期畢業']
     },
     {
-      name: '潘玉顯資優高中（Phan Ngoc Hien High School for the Gifted）',
-      degree: '數學與資訊科學專班',
+      name: '潘玉顯資優高中（THPT Chuyên Phan Ngọc Hiển）',
+      degree: '高中數學與資訊專班',
       period: '2019 — 2022',
       logo: 'assets/images/education/phan-ngoc-hien.png',
       detail: '省級資訊學優秀學生競賽二等獎'
