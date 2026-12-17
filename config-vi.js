@@ -35,7 +35,7 @@ window.PORTFOLIO_CONFIG = {
   // Paste Google Drive file-sharing links (Viewer access) between the quotes.
   // Empty links leave the credential button disabled.
   certificateLinks: {
-    scudem: '',
+    scudem: 'https://www.comap-math.org/scudem/2026Certs/26098.pdf',
     'spring-school': 'https://drive.google.com/file/d/1hYqNK4JHZfe1_irOxVXsZ7MjPJkT4a05/view',
     aiesec: 'https://drive.google.com/file/d/1YAMsUAVQ9Hn3ksW4PNzCAboMDUw_AZ3V/view',
     datathon: 'https://drive.google.com/file/d/19IjRO2HQryZbS37hLI7SOk4CbSO6TTZL/view'
